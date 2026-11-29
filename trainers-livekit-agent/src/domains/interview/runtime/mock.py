@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import logging
 from collections.abc import Mapping
 from typing import Any
 
@@ -10,6 +11,8 @@ from services.agent.unified import UnifiedAgent
 
 from .factory import InterviewRuntimeError, RuntimeServices
 from .models import InterviewType, ResolvedInterview
+
+logger = logging.getLogger(__name__)
 
 # Longest starter question accepted from room metadata.
 STARTER_MAX_CHARS = 300
@@ -77,6 +80,15 @@ class MockInterviewRuntime:
             and services.screen_inspection_enabled
         ):
             tools.extend(build_screen_tools(services.screen_feedback))
+        notes = getattr(self._profile, "notes", None)
+        if notes:
+            from tools.notes import build_notes_tools
+
+            try:
+                tools.extend(build_notes_tools(notes))
+            except FileNotFoundError:
+                # The twin still works without the notes if their file wasn't deployed.
+                logger.warning("notes_missing name=%s", notes)
         return tools
 
     def build_agent(

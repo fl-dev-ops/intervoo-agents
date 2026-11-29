@@ -127,7 +127,8 @@
         "editor_events": false,
         "screen_inspection": false,
         "screen_feedback_timer": false
-      }
+      },
+      "notes": "prathosh"
     },
     "johnny-daniele": {
       "agent_type": "mock-interview-agent",
