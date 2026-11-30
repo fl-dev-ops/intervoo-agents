@@ -77,7 +77,8 @@ class FormulaSplitter:
     def _resolve(self, inner: str) -> str:
         if _SEP not in inner:
             return inner.strip()
-        latex, words = (part.strip() for part in inner.split(_SEP, 1))
+        # Split at the LAST "||": LaTeX itself uses || (KL divergence, norms), the spoken words never do.
+        latex, words = (part.strip() for part in inner.rsplit(_SEP, 1))
         if latex and words:
             self._on_formula(latex, words)
         return words or latex
@@ -85,7 +86,7 @@ class FormulaSplitter:
     @staticmethod
     def _clean(text: str) -> str:
         if _SEP in text:
-            text = text.split(_SEP, 1)[1]
+            text = text.rsplit(_SEP, 1)[1]
         return text.replace(_OPEN, "").replace(_CLOSE, "").replace(_SEP, "")
 
 
