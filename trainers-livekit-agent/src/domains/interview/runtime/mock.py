@@ -53,8 +53,9 @@ class MockInterviewRuntime:
         starter = metadata.get("starter")
         if isinstance(starter, str) and starter.strip():
             self.starter = " ".join(starter.split())[:STARTER_MAX_CHARS]
-        # "Ask me anything" on the welcome page asks for a different opening.
+        # "Ask me anything" and "Role play review" on the welcome page each ask for their own opening.
         self.ama = metadata.get("opener") == "ama"
+        self.review = metadata.get("opener") == "review"
         return build_prompt_context(metadata)
 
     def build_tools(self, services: RuntimeServices) -> list[Any]:
@@ -105,7 +106,9 @@ class MockInterviewRuntime:
             instructions=instructions,
             tools=tools,
             initial_reply=(
-                self._profile.ama_reply
+                self._profile.review_reply
+                if self.review and getattr(self._profile, "review_reply", None)
+                else self._profile.ama_reply
                 if self.ama and getattr(self._profile, "ama_reply", None)
                 else self.initial_reply
             ),

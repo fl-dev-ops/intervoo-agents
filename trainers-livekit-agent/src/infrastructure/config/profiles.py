@@ -40,6 +40,8 @@ class AgentProfile:
     avatar_persona_name: str | None
     starter_reply: str | None = None
     ama_reply: str | None = None
+    # A second fixed opening, for a button that starts a role play review (opener "review").
+    review_reply: str | None = None
     # Spoken-only spellings sent to the TTS, e.g. {"Seán": "Shawn"}; transcripts keep the original text.
     voice_pronounce: tuple[tuple[str, str], ...] = ()
     # The model writes formulas as [[ latex || words ]]: the voice says the words, the chat typesets the LaTeX.
@@ -127,6 +129,7 @@ def _parse_profile(agent_id: str, value: Any) -> AgentProfile:
         avatar_persona_name=_optional_str(avatar.get("persona_name")),
         starter_reply=_optional_str(value.get("starter_reply")),
         ama_reply=_optional_str(value.get("ama_reply")),
+        review_reply=_optional_str(value.get("review_reply")),
         formulas_to_chat=bool(value.get("formulas_to_chat", False)),
         notes=_optional_str(value.get("notes")),
     )
