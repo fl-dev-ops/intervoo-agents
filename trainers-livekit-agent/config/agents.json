@@ -128,7 +128,8 @@
         "screen_inspection": false,
         "screen_feedback_timer": false
       },
-      "notes": "prathosh"
+      "notes": "prathosh",
+      "starter_reply": "This conversation is different: the learner picked a course on the welcome page before the call started, and their first message names it. For this first reply only, do not say the OPENING MESSAGE. Say exactly: Hi, I'm Prathosh's AI twin, and I've been created to help you with the COURSE course. Ask me your doubts. Replace COURSE with the course their message names: Mathematical Foundations of Machine Learning, or Deep Generative Models. Then wait for their doubt."
     },
     "johnny-daniele": {
       "agent_type": "mock-interview-agent",
