@@ -564,6 +564,30 @@
         "screen_inspection": false,
         "screen_feedback_timer": false
       }
+    },
+    "cecilia-pellet-many": {
+      "agent_type": "mock-interview-agent",
+      "prompt_url": "prompts/interview/cecilia-pellet-many/AMA.md",
+      "resume_prompt_url": "prompts/interview/cecilia-pellet-many/AMA.md",
+      "evaluator_prompt_url": "prompts/interview/cecilia-pellet-many/AMA.md",
+      "initial_reply": "Start the conversation with the exact OPENING MESSAGE from your system instructions, then wait for the user's reply.",
+      "starter_reply": "This conversation is different: the user picked the question they just asked on the welcome page, before the call started. For this conversation, your first reply replaces the OPENING MESSAGE, so do not say the OPENING MESSAGE. Keep the whole reply under 70 spoken words: first, in one short sentence, reflect back what they asked in your own words. Never use a generic line such as good question or great question. Then say you are Cécilia Pellet-Many's AI twin. Then give the first step of Cécilia's answer and end with one question.",
+      "ama_reply": "Start the conversation by saying exactly: Hi, I'm Cécilia Pellet-Many's AI twin. What would you like to ask about speaking English at work, your accent, or your next pitch or presentation? Then wait for the user's reply.",
+      "review_reply": "Start the conversation by saying exactly: Hi, I'm Cécilia Pellet-Many's AI twin. Let's review your role play session. How do you think it went? Then wait for the user's reply.",
+      "voice": {
+        "speaker": "rohan",
+        "provider": "voxcpm2",
+        "id": "cmxcmgi1m0000uzuhj83srb3e",
+        "pronounce": {
+          "Pellet-Many": "Peh-lay Mah-nee"
+        }
+      },
+      "tools": {
+        "end_call": false,
+        "editor_events": false,
+        "screen_inspection": false,
+        "screen_feedback_timer": false
+      }
     }
   }
 }
