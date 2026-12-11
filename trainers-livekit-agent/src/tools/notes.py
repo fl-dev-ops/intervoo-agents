@@ -34,11 +34,11 @@ DESCRIPTIONS = {
         "either side of them and the best keyword matches, word for word, with document and page number."
     ),
     "douglas-hannah": (
-        "Read Douglas Hannah's own lecture videos from his MBA course, word for word: 'e1' (Entrepreneurship I: Laying "
-        "the Foundation) and 'e2' (Entrepreneurship II: Preparing for Launch), each video split into pages. Pass the key "
-        "terms of the question as query, and the pages you picked from COURSE CONTENTS as pages (for example "
-        "['e1:80', 'e2:130']). Returns those pages, the pages either side of them and the best keyword matches, with "
-        "the video title and page number."
+        "Read Douglas Hannah's own words: his MBA lecture videos, 'e1' (Entrepreneurship I: Laying the Foundation) and "
+        "'e2' (Entrepreneurship II: Preparing for Launch), and 'about' (his talks, interview, LinkedIn posts, CV and class "
+        "handouts), split into pages. Pass the key terms of the question as query, and the pages you picked from COURSE "
+        "CONTENTS as pages (for example ['e1:80', 'about:60']). Returns those pages, the pages either side of them and "
+        "the best keyword matches, with the source title and page number."
     ),
 }
 

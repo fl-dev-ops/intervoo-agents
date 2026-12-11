@@ -603,6 +603,8 @@
         "persona_name": "Douglas"
       },
       "initial_reply": "Start the conversation with the exact OPENING MESSAGE from your system instructions, then wait for the learner's question.",
+      "ama_reply": "Start the conversation by saying exactly: Hi, I'm Douglas Hannah's AI twin. Ask me anything about his entrepreneurship courses, his research or his work. Then wait for the learner's question.",
+      "starter_reply": "This conversation is different: the learner picked a course on the welcome page before the call started, and their first message names it. For this first reply only, do not say the OPENING MESSAGE. If their message names Entrepreneurship I, say exactly: Hi, I'm Douglas Hannah's AI twin, and I'm here to help you with Entrepreneurship I: Laying the Foundation, from finding an idea and customer discovery to your team and business model. What's your question? If it names Entrepreneurship II, say exactly: Hi, I'm Douglas Hannah's AI twin, and I'm here to help you with Entrepreneurship II: Preparing for Launch, from testing your idea and pricing to raising money and growth. What's your question? Then wait for their question.",
       "voice": {
         "speaker": "rohan",
         "provider": "voxcpm2",
