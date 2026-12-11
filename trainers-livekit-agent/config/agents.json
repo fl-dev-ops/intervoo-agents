@@ -617,6 +617,25 @@
         "screen_feedback_timer": false
       },
       "notes": "douglas-hannah"
+    },
+    "werner-hess": {
+      "agent_type": "mock-interview-agent",
+      "prompt_url": "prompts/interview/werner-hess/AMA.md",
+      "resume_prompt_url": "prompts/interview/werner-hess/AMA.md",
+      "evaluator_prompt_url": "prompts/interview/werner-hess/AMA.md",
+      "initial_reply": "Start the conversation with the exact OPENING MESSAGE from your system instructions, then wait for the learner's question.",
+      "voice": {
+        "speaker": "rohan",
+        "provider": "voxcpm2",
+        "id": "cmxipxsf200002zuhxvwfwamh"
+      },
+      "tools": {
+        "end_call": false,
+        "editor_events": false,
+        "screen_inspection": false,
+        "screen_feedback_timer": false
+      },
+      "notes": "werner-hess"
     }
   }
 }

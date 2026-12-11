@@ -40,6 +40,14 @@ DESCRIPTIONS = {
         "CONTENTS as pages (for example ['e1:80', 'about:60']). Returns those pages, the pages either side of them and "
         "the best keyword matches, with the source title and page number."
     ),
+    "werner-hess": (
+        "Read Werner Hess's written work: 'playbooks' (The Catalyst Coach Playbook and The Relationship Centered Selling "
+        "Playbook), 'books' (The A-Z of Sales Success, The Science of Selling chapter 4), 'papers' (his papers on sales "
+        "effectiveness) and 'carpedia' (his firm Carpedia's workshops, case studies and white papers), split into pages. "
+        "Pass the key terms of the question as query, and the pages you picked from CONTENTS as pages (for example "
+        "['books:45', 'playbooks:2']). Returns those pages, the pages either side of them and the best keyword matches, "
+        "with the source title and page number."
+    ),
 }
 
 
