@@ -592,6 +592,29 @@
         "screen_inspection": false,
         "screen_feedback_timer": false
       }
+    },
+    "douglas-hannah": {
+      "agent_type": "mock-interview-agent",
+      "prompt_url": "prompts/interview/douglas-hannah/AMA.md",
+      "resume_prompt_url": "prompts/interview/douglas-hannah/AMA.md",
+      "evaluator_prompt_url": "prompts/interview/douglas-hannah/AMA.md",
+      "avatar": {
+        "persona_id": "544a05e6-0d46-49e5-88f5-ea47a0d340ea",
+        "persona_name": "Douglas"
+      },
+      "initial_reply": "Start the conversation with the exact OPENING MESSAGE from your system instructions, then wait for the learner's question.",
+      "voice": {
+        "speaker": "rohan",
+        "provider": "voxcpm2",
+        "id": "cmxha7sr2000057itwyet6lrm"
+      },
+      "tools": {
+        "end_call": false,
+        "editor_events": false,
+        "screen_inspection": false,
+        "screen_feedback_timer": false
+      },
+      "notes": "douglas-hannah"
     }
   }
 }

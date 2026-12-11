@@ -26,6 +26,22 @@ MAX_CHARS_PER_PAGE = 2500
 MAX_PAGES = 9
 _TOKEN = re.compile(r"[a-z0-9]+")
 
+DESCRIPTIONS = {
+    "prathosh": (
+        "Read Prathosh's own handwritten class notes: 'math-ml' (Mathematical Foundations of ML) and 'genai-iitm' "
+        "(Deep Generative Models, GenAI IITM). Pass the key terms of the question as query, and the pages you picked "
+        "from NOTES CONTENTS as pages (for example ['genai-iitm:84', 'math-ml:49']). Returns those pages, the pages "
+        "either side of them and the best keyword matches, word for word, with document and page number."
+    ),
+    "douglas-hannah": (
+        "Read Douglas Hannah's own lecture videos from his MBA course, word for word: 'e1' (Entrepreneurship I: Laying "
+        "the Foundation) and 'e2' (Entrepreneurship II: Preparing for Launch), each video split into pages. Pass the key "
+        "terms of the question as query, and the pages you picked from COURSE CONTENTS as pages (for example "
+        "['e1:80', 'e2:130']). Returns those pages, the pages either side of them and the best keyword matches, with "
+        "the video title and page number."
+    ),
+}
+
 
 def _tokens(text: str) -> list[str]:
     # \theta -> theta, x_{t-1} -> x t 1; keeps formulas searchable by the names people say out loud
@@ -75,15 +91,7 @@ def load_index(name: str) -> NotesIndex:
 def build_notes_tools(name: str) -> list[Any]:
     index = load_index(name)
 
-    @function_tool(
-        name="look_up_notes",
-        description=(
-            "Read Prathosh's own handwritten class notes: 'math-ml' (Mathematical Foundations of ML) and 'genai-iitm' "
-            "(Deep Generative Models, GenAI IITM). Pass the key terms of the question as query, and the pages you picked "
-            "from NOTES CONTENTS as pages (for example ['genai-iitm:84', 'math-ml:49']). Returns those pages, the pages "
-            "either side of them and the best keyword matches, word for word, with document and page number."
-        ),
-    )
+    @function_tool(name="look_up_notes", description=DESCRIPTIONS.get(name, DESCRIPTIONS["prathosh"]))
     async def look_up_notes(query: str = "", pages: list[str] | None = None) -> dict[str, object]:
         wanted: list[tuple[str, int]] = []
         for ref in pages or []:
