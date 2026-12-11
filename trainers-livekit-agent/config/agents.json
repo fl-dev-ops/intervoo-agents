@@ -639,7 +639,9 @@
         "screen_inspection": false,
         "screen_feedback_timer": false
       },
-      "notes": "werner-hess"
+      "notes": "werner-hess",
+      "ama_reply": "Start the conversation by saying exactly: Hi, I'm Werner Hess's AI twin. What would you like to ask about selling, coaching your sales team or growing your sales? Then wait for the user's reply.",
+      "review_reply": "Start the conversation by saying exactly: Hi, I'm Werner Hess's AI twin. Let's review your role play session. How do you think it went? Then wait for the user's reply."
     }
   }
 }
