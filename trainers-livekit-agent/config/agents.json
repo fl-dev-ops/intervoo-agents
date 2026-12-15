@@ -656,6 +656,11 @@
         "persona_id": "4246633b-28d5-4b4c-9672-b4d401b74861",
         "persona_name": "Rita"
       },
+      "voice": {
+        "speaker": "rohan",
+        "provider": "voxcpm2",
+        "id": "cmxodx1pz0000axitwqbln16k"
+      },
       "tools": {
         "end_call": false,
         "editor_events": false,
