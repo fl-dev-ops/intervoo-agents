@@ -652,6 +652,10 @@
       "starter_reply": "This conversation is different: the user picked the question they just asked on the welcome page, before the call started. For this conversation, your first reply replaces the OPENING MESSAGE, so do not say the OPENING MESSAGE. Keep the whole reply under 70 spoken words: first, in one short sentence, reflect back what they asked in your own words. Never use a generic line such as good question or great question. Then say you are Rita Berrada's AI twin. Then give the first step of Rita's answer and end with one question.",
       "ama_reply": "Start the conversation by saying exactly: Hi, I'm Rita Berrada's AI twin. What would you like to ask about public speaking, stage fright or interviews? Then wait for the user's reply.",
       "review_reply": "Start the conversation by saying exactly: Hi, I'm Rita Berrada's AI twin. Let's review your role play session. How do you think it went? Then wait for the user's reply.",
+      "avatar": {
+        "persona_id": "4246633b-28d5-4b4c-9672-b4d401b74861",
+        "persona_name": "Rita"
+      },
       "tools": {
         "end_call": false,
         "editor_events": false,
