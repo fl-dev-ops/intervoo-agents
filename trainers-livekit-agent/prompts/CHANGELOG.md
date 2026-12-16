@@ -4,6 +4,7 @@ Read this checklist before editing an interview prompt or creating a new version
 
 ## Before editing
 
+- 2026-12-16: Rita Berrada: new Anam persona a6d60a96-fb1f-4e2c-b154-44464b68f02e (config only, prompt unchanged).
 - 2026-12-16: Rita Berrada: role-play debrief like Yann, Sascha and Cecilia. A ROLE PLAY YOU CAN DEBRIEF now holds Sam's Studio session of 'Your turn in the weekly meeting' with Claire Martin, word for word (speakers split, recorder's closing narration dropped), and the five scoring points (20/20/15/25/20); HOW YOU DEBRIEF IT added (only when asked; one point per reply, under 80 words; Rita's warm and direct style). Redeploy required.
 - 2026-12-15: Rita Berrada: Anam persona and VoxCPM2 voice (her French intro, speaks English); deployed.
 - 2026-12-14: Neil Ruiters: voice.pronounce Ruiters -> Ray-ters (Lalith, from his own radio show intro).
