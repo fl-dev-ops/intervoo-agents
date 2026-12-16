@@ -4,6 +4,7 @@ Read this checklist before editing an interview prompt or creating a new version
 
 ## Before editing
 
+- 2026-12-16: Rita Berrada: role-play debrief like Yann, Sascha and Cecilia. A ROLE PLAY YOU CAN DEBRIEF now holds Sam's Studio session of 'Your turn in the weekly meeting' with Claire Martin, word for word (speakers split, recorder's closing narration dropped), and the five scoring points (20/20/15/25/20); HOW YOU DEBRIEF IT added (only when asked; one point per reply, under 80 words; Rita's warm and direct style). Redeploy required.
 - 2026-12-15: Rita Berrada: Anam persona and VoxCPM2 voice (her French intro, speaks English); deployed.
 - 2026-12-14: Neil Ruiters: voice.pronounce Ruiters -> Ray-ters (Lalith, from his own radio show intro).
 - 2026-12-12: Rita Berrada: new twin (prompts/interview/rita-berrada/AMA.md, written by Claude at Lalith's request; an English demo from her French material, like Yann's). Ideas extracted from her 142 French LinkedIn posts and 2 videos by Gemini 3.5 Flash in English with a French quote each; 126 of 134 quotes matched her text exactly and only those were used (the 7-38-55 and 75 percent figures left out). Always answers in English. Profile rita-berrada with ama_reply and review_reply; no avatar or voice yet. Not deployed.
